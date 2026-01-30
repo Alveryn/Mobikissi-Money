@@ -1,0 +1,20 @@
+{
+  "functions": {
+    "source": "functions"
+  },
+  "emulators": {
+    "functions": {
+      "port": 5001
+    },
+    "dataconnect": {
+      "port": 9400,
+      "dataDir": "dataconnect/.dataconnect/pgliteData"
+    },
+    "extensions": {
+      "port": 5001
+    }
+  },
+  "dataconnect": {
+    "source": "dataconnect"
+  }
+}
